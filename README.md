@@ -211,33 +211,6 @@ Open to paid Summer 2026 internships in the UK
 
 ---
 
-## 📈 Language Proficiency
-
-```
-Python       ████████████████████  Expert     production ML · ETL · data pipelines
-SQL          ████████████████░░░░  Advanced   Delta Lake · complex queries · ORM
-Go           ████████████░░░░░░░░  Advanced   AI agents · payment systems
-TypeScript   ████████████░░░░░░░░  Advanced   quantfin.dev platform
-Bash         ███████████░░░░░░░░░  Advanced   scripting · Linux · CTF
-JavaScript   ██████████░░░░░░░░░░  Advanced   frontend · automation
-Rust         ████████░░░░░░░░░░░░  Proficient
-R            ███████░░░░░░░░░░░░░  Proficient university · econometrics
-HTML         ██████░░░░░░░░░░░░░░  Working
-```
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [quantfin](https://github.com/maksimkitikov/quantfin) | AI-native market analytics platform - live at quantfin.dev | Python · TypeScript · GARCH · CAPM · OpenAI |
-| [bot_up](https://github.com/maksimkitikov/bot_up) | AI-powered Telegram bot for internal team automation | Python · Anthropic API · Google Sheets |
-| [ATS](https://github.com/maksimkitikov/ATS) | AI-powered Applicant Tracking System - LLM scoring on 100-point rubric, semantic-layer chat, pgvector search | Python · Anthropic API · Supabase · pgvector · Streamlit |
-| [uk-intern-hunter](https://github.com/maksimkitikov/uk-intern-hunter) | UK internship opportunity tracker | Python |
-
----
-
 ## 📊 GitHub Stats
 
 ![](https://streak-stats.demolab.com/?user=maksimkitikov&theme=highcontrast&hide_border=false)
