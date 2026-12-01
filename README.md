@@ -1,4 +1,4 @@
-Data & ML Engineer @ Upside Analytics (New York - remote - part-time)
+Data & ML Engineer @ Upside Analytics (New York - remote)
 
 Founder & President @ QuantFin Society (500+ members · [quantfin.dev](https://quantfin.dev))
 
@@ -133,14 +133,6 @@ Databases      PostgreSQL · MySQL · Microsoft SQL Server · SQLite
 Tools          Power BI · Postman · Notion · Jira · GitHub · Git
 Security       Web App Vulnerability Testing · API Security · OAuth2
                CTF · Burp Suite · Wireshark · Threat Modelling
-
-
-
-   AVAILABILITY 
-
-
-
-Open to paid Summer 2026 internships in the UK
 
 
 
